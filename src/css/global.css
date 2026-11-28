@@ -1,0 +1,55 @@
+/* ===== Tags de tipo de Pokémon ===== */
+
+/* Estilo base de todas as tags */
+.type {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 15px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-align: center;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+/* Cores de cada tipo (padrão dos jogos) */
+.tipo-normal   { background-color: #A8A77A; }
+.tipo-fire     { background-color: #EE8130; }
+.tipo-water    { background-color: #6390F0; }
+.tipo-electric { background-color: #F7D02C; }
+.tipo-grass    { background-color: #7AC74C; }
+.tipo-ice      { background-color: #96D9D6; }
+.tipo-fighting { background-color: #C22E28; }
+.tipo-poison   { background-color: #A33EA1; }
+.tipo-ground   { background-color: #E2BF65; }
+.tipo-flying   { background-color: #A98FF3; }
+.tipo-psychic  { background-color: #F95587; }
+.tipo-bug      { background-color: #A6B91A; }
+.tipo-rock     { background-color: #B6A136; }
+.tipo-ghost    { background-color: #735797; }
+.tipo-dragon   { background-color: #6F35FC; }
+.tipo-dark     { background-color: #705746; }
+.tipo-steel    { background-color: #B7B7CE; }
+.tipo-fairy    { background-color: #D685AD; }
+
+
+/* ***Scrollbar CSS*** */
+
+*::-webkit-scrollbar {
+    width: 12px;
+}
+
+*::-webkit-scrollbar-track {
+    background: #f1e9e9;
+}
+
+*::-webkit-scrollbar-thumb {
+    background-color: #582965;
+    border-radius: 10px;
+    border: 3px solid #ffffff;
+}
+
+
+
+
