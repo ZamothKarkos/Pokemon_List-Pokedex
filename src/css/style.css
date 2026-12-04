@@ -96,12 +96,6 @@ main .cartao-pokemon .type{
     gap: 15px;
 }
 
-/* main .cartao-pokemon .type{
-    padding: 10px;
-    border-radius: 15px;
-
-} */
-
 main .descricao{
     max-height: 80px;
     overflow-y: scroll;
