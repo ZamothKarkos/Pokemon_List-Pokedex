@@ -108,3 +108,34 @@ main .descricao{
     font-size: 14px;
     padding-right: 10px;
 }
+
+main .cartao-pokemon .botoes-imagem {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 4px;
+    width: 100%;
+}
+
+main .cartao-pokemon .botao-alterar-imagem {
+    flex: 1;
+    min-width: 0;
+    padding: 5px 4px;
+    border: none;
+    border-radius: 8px;
+    background-color: #582965;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+main .cartao-pokemon .botao-alterar-imagem:hover {
+    background-color: #7a3a8c;
+}
+
+main .cartao-pokemon .botao-alterar-imagem.ativo {
+    background-color: #f95587;
+}

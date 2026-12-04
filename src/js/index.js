@@ -39,3 +39,40 @@ botaoAlterarTema.addEventListener("click", () => {
         imagemBotaoTrocaDeTema.setAttribute("src", "./src/image/moon.png");
     }
 });
+
+document.addEventListener("click", (evento) => {
+    const botao = evento.target.closest(".botao-alterar-imagem");
+    if (!botao) return;
+
+    const cartao = botao.closest(".cartao-pokemon");
+    const imagem = cartao.querySelector(".gif");
+    const forma = botao.dataset.forma;
+
+    // guarda a imagem original na primeira vez
+    if (!imagem.dataset.original) {
+        imagem.dataset.original = imagem.src;
+    }
+
+    const jaAtivo = botao.classList.contains("ativo");
+
+    // limpa tudo: volta à imagem original e desmarca os botões
+    imagem.src = imagem.dataset.original;
+    imagem.classList.remove("dynamax");
+    cartao.querySelectorAll(".botao-alterar-imagem").forEach((b) => b.classList.remove("ativo"));
+
+    // se clicou no botão que já estava ativo, fica só o reset
+    if (jaAtivo) return;
+
+    botao.classList.add("ativo");
+
+    const urlDaForma = cartao.dataset[forma];
+
+    if (urlDaForma) {
+        imagem.src = urlDaForma;
+    }
+
+    // Dynamax comum (sem Gigamax): mantém a imagem e só aplica o efeito de tamanho
+    if (forma === "gmax") {
+        imagem.classList.add("dynamax");
+    }
+});
