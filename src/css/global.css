@@ -50,6 +50,34 @@
     border: 3px solid #ffffff;
 }
 
+/* ===== Fundo animado de pokébolas ===== */
 
+body::before {
+    content: "";
+    position: fixed;
+    inset: -320px;                       /* maior que a tela: o movimento nunca mostra bordas vazias */
+    background: url("../image/pokebolas.jpg");
+    background-size: 320px 320px;        /* tamanho de cada bloco do padrão */
+    z-index: -1;                         /* fica atrás de todo o conteúdo */
+    pointer-events: none;
+    transition: filter 0.3s ease-in-out;
+    animation: mover-fundo 20s linear infinite;
+}
 
+/* move exatamente 1 bloco (320px) para o loop não ter "pulo" */
+@keyframes mover-fundo {
+    from { transform: translate(0, 0); }
+    to   { transform: translate(320px, 320px); }
+}
 
+/* o fundo escurece junto com o botão de tema */
+body.dark-mode::before {
+    filter: brightness(0.25);
+}
+
+/* respeita quem desativa animações no sistema */
+@media (prefers-reduced-motion: reduce) {
+    body::before {
+        animation: none;
+    }
+}
