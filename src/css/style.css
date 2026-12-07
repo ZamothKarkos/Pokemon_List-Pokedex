@@ -18,6 +18,8 @@ header {
     /* background-color: green; */
     display: flex;
     justify-content: space-between;
+    border: #333333 10px solid;
+    background-color: rgba(207, 42, 42, 0.856);
 }
 
 header .logo,
