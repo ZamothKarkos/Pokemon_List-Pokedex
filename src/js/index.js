@@ -76,3 +76,34 @@ document.addEventListener("click", (evento) => {
         imagem.classList.add("dynamax");
     }
 });
+
+/* ===== Menu hambúrguer da pokébola ===== */
+const botaoMenu = document.getElementById("botao-menu");
+const menuGeracoes = document.getElementById("menu-geracoes");
+
+function abrirMenu() {
+    menuGeracoes.hidden = false;
+    botaoMenu.setAttribute("aria-expanded", "true");
+}
+
+function fecharMenu() {
+    menuGeracoes.hidden = true;
+    botaoMenu.setAttribute("aria-expanded", "false");
+}
+
+botaoMenu.addEventListener("click", (evento) => {
+    evento.stopPropagation();
+    menuGeracoes.hidden ? abrirMenu() : fecharMenu();
+});
+
+// clicar fora do menu fecha
+document.addEventListener("click", (evento) => {
+    if (!menuGeracoes.hidden && !menuGeracoes.contains(evento.target)) {
+        fecharMenu();
+    }
+});
+
+// tecla Esc fecha
+document.addEventListener("keydown", (evento) => {
+    if (evento.key === "Escape") fecharMenu();
+});

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon List - Pokedex</title>
+    <link rel="stylesheet" href="src/css/reset.css">
+    <link rel="stylesheet" href="src/css/global.css">
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="src/css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Saira:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+        <div class="menu-pokebola">
+            <button type="button" id="botao-menu" class="botao-menu" aria-label="Abrir menu de gerações"
+                aria-expanded="false" aria-controls="menu-geracoes">
+                <img src="src/image/pokeball.png" alt="pokeball" class="logo">
+            </button>
+            <nav id="menu-geracoes" class="menu-geracoes" hidden>
+                <ul role="menu">
+                    <li><a href="index.html" role="menuitem">1ª Geração</a></li>
+                    <li><a href="geracao-2.html" role="menuitem">2ª Geração</a></li>
+                    <li><a href="geracao-3.html" role="menuitem">3ª Geração</a></li>
+                    <li><a href="geracao-4.html" role="menuitem">4ª Geração</a></li>
+                    <li><a href="geracao-5.html" role="menuitem">5ª Geração</a></li>
+                    <li><a href="geracao-6.html" role="menuitem">6ª Geração</a></li>
+                    <li><a href="geracao-7.html" role="menuitem">7ª Geração</a></li>
+                    <li><a href="geracao-8.html" role="menuitem">8ª Geração</a></li>
+                    <li><a href="geracao-9.html" role="menuitem">9ª Geração</a></li>
+                </ul>
+            </nav>
+        </div>
+        <span class="main-title">
+            <h1>Projec Pokedex- 2ª Geração - Jotho</h1>
+        </span>
+        <button id="botao-alterar-tema">
+            <img src="src/image/sun.png" alt="sun" class="image-botao">
+        </button>
+    </header>
+
+    <main>
+        <ul class="listagem-pokemon">
+            <li class="cartao-pokemon"
+                data-shiny="https://img.pokemondb.net/sprites/black-white/anim/shiny/chikorita.gif" data-alolan=""
+                data-gmax="" data-maga="">
+                <div class="informacoes">
+                    <span>#152 </span>
+                    <span>Chicorita</span>
+                </div>
+                <a href="https://img.pokemondb.net/sprites/black-white/anim/normal/chikorita.gif">
+                    <img src="https://img.pokemondb.net/sprites/black-white/anim/normal/chikorita.gif" alt="Chikorita"
+                        class="gif">
+                </a>
+                <div class="botoes-imagem">
+                    <button type="button" class="botao-alterar-imagem" data-forma="shiny">✨ Shiny</button>
+                </div>
+                <ul class="type">
+                    <li class="tipo-grass">grass</li>
+                </ul>
+                <p class="descricao">A grass-type Pokémon that is known for its gentle nature and ability to
+                    photosynthesize. Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum, exercitationem
+                    laborum! Veniam, dolore. Ad vel inventore unde voluptatum illo, ipsam, officia totam sit
+                    exercitationem enim nam? Pariatur officia sed sapiente?</p>
+
+            </li>
+        </ul>
+    </main>
+
+
+    <script src="src/js/index.js"></script>
+</body>
+
+</html>
