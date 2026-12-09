@@ -1,8 +1,10 @@
-h1 .main-title{
-    background-color: #5c0c7c;
+.main-title h1{
+    font-size: 27px;
 }
+
+
 body {
-    font-family: 'preconnect', sans-serif;
+    font-family: 'Saira', sans-serif;
     max-width: 1280px;
     margin: 0 auto;
     background-color: #5e5b5bad;
